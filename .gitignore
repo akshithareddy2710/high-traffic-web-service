@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Database
+high_traffic.db
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
